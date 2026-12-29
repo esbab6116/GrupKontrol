@@ -1,0 +1,11 @@
+# Yerel rapor ve oturum dosyaları
+/Adaylar.html
+/siradaki.txt
+/siradaki-yedek.txt
+/bekleme.json
+/tarama.lock
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
